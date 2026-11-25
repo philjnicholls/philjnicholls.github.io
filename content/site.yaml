@@ -163,6 +163,7 @@ experience:
       - Remediated penetration-test findings and added mutual-TLS service authentication, ClamAV upload scanning and encryption at rest.
       - Migrated apps to Django 5 and Python 3.12, squashed migrations across 84 apps and moved deployments to Ansible.
       - Maintain the shared library every NPA app depends on, and designed lab-based technical interviews for hiring.
+      - "Use my own multi-agent Claude Code workflow on this contract: I approve each plan, then AI agents build, review and test it in rounds behind automated checks."
   - org: Freelance
     role: Senior Python & Backend Developer
     dates: Aug 2015 – May 2021
