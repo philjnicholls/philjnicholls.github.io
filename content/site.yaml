@@ -62,9 +62,11 @@ about:
     5+ fully remote. I own systems end to end: architecture, PostGIS
     performance, Linux operations, deployment and observability.
   - >-
-    I work AI-first, using Claude Code with custom per-app skills to
-    standardise deployments and speed up review, and I ship applied AI such
-    as a computer-vision service that identifies species in camera-trap images.
+    I work AI-first with Claude Code: custom per-app skills standardise
+    deployments and speed up review, and my own multi-agent workflow takes
+    each change through a plan I approve, development, code review and tests.
+    I also ship applied AI, such as a computer-vision service that identifies
+    species in camera-trap images.
 
 work:
   - title: Wildlife early-warning platform
@@ -132,6 +134,19 @@ projects:
       Reels and carousels are rendered automatically, with captions from Claude
       and nothing posted until it's approved. A personal project, designed and
       built end to end in Python.
+  - title: tui-trello
+    url: https://github.com/philjnicholls/tui-trello
+    body: >-
+      A keyboard-first Trello client for the terminal, published on PyPI. I
+      work mostly in the terminal; it lets me jump in and out of tickets and
+      pass their links to AI tools. It has four views, vim-style keys, search
+      across every board, OAuth 2.0 login with PKCE and right-to-left text.
+      Python on Textual and Rich, 10,000+ lines, 557 tests, CI on Python 3.11
+      to 3.14 and macOS. Built AI-first with Claude Code over 9 days; its last
+      10 features, the release included, went through my own multi-agent
+      workflow: a plan I approve, then development, code review and tests in
+      rounds (33 in all), and a project-manager report on each. Open source,
+      MIT licence.
 
 experience:
   - org: Israel Nature and Parks Authority
@@ -183,7 +198,7 @@ skills:
   - group: data and gis
     items: [PostgreSQL, PostGIS, spatial query optimisation, geometry cleaning, GPS and accelerometer telemetry, geofencing]
   - group: applied ai
-    items: [computer vision, MegaDetector, AI-assisted engineering with Claude Code]
+    items: [computer vision, MegaDetector, AI-assisted engineering with Claude Code, multi-agent Claude Code workflows]
   - group: operations
     items: [Ubuntu, Ansible, Nginx, zero-downtime deployment, Prometheus, Grafana, Sentry, security hardening]
   - group: leadership
